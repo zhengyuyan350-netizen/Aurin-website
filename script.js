@@ -5,14 +5,14 @@ const products = [
     category: "face",
     categoryLabel: "Face Brush",
     description:
-      "A softly domed complexion brush designed for diffused powders, cream bronzers, and barely-there coverage.",
+      "A softly domed complexion brush for diffused powders, quiet bronzing, and coverage that remains close to skin.",
     useCase: "Powder, bronzer, soft foundation blending",
     finish: "Airbrushed natural diffusion",
     fibers: "Silk-soft vegan fibers",
     handle: "Weighted warm taupe handle",
     visualClass: "face-detail",
     materials:
-      "The Veil Complexion Brush pairs ultra-soft vegan fibers with a brushed champagne ferrule and a balanced taupe handle. Its rounded density helps product melt into skin without harsh edges.",
+      "The Veil Complexion Brush pairs ultra-soft vegan fibers with a brushed champagne ferrule and a balanced taupe handle. Its rounded density lets product settle into skin without visible edges.",
     tutorial: [
       "Sweep the brush across pressed or loose powder with light pressure.",
       "Tap away excess, then buff from the center of the face outward.",
@@ -26,14 +26,14 @@ const products = [
     category: "face",
     categoryLabel: "Face Brush",
     description:
-      "An angled face brush that follows natural contours for quiet dimension and controlled warmth.",
+      "An angled face brush that follows natural contours for low-contrast dimension and controlled warmth.",
     useCase: "Contour, blush, cream color",
     finish: "Seamless sculpted warmth",
     fibers: "Tapered vegan fiber blend",
     handle: "Long balanced handle",
     visualClass: "face-detail",
     materials:
-      "A tapered fiber profile and angled head support precision without striping. The ferrule is shaped to preserve movement at the tip while maintaining control at the base.",
+      "A tapered fiber profile and angled head support precision without striping. The ferrule preserves movement at the tip while keeping control at the base.",
     tutorial: [
       "Load color onto the longest edge of the brush head.",
       "Glide under cheekbones or across the cheek plane using short strokes.",
@@ -47,14 +47,14 @@ const products = [
     category: "eye",
     categoryLabel: "Eye Brush",
     description:
-      "A slim eye brush for precise shadow placement, soft liner work, and refined definition.",
+      "A slim eye brush for exact shadow placement, softened liner work, and definition that stays restrained.",
     useCase: "Shadow detail, liner, lower lash softness",
     finish: "Delicate definition",
     fibers: "Fine tapered vegan fibers",
     handle: "Slim precision handle",
     visualClass: "eye-detail",
     materials:
-      "Fine tapered fibers are arranged in a compact silhouette for detail work. A slim handle supports controlled gestures around the lash line and crease.",
+      "Fine tapered fibers are arranged in a compact silhouette for detail work. A slim handle supports controlled gestures around the lash line and crease without heaviness.",
     tutorial: [
       "Pick up a small amount of shadow with the brush tip.",
       "Press along the lash line or outer corner for targeted placement.",
@@ -68,14 +68,14 @@ const products = [
     category: "eye",
     categoryLabel: "Eye Brush",
     description:
-      "A tapered blending brush that creates gentle gradients across the lid and crease.",
+      "A tapered blending brush that creates gentle gradients across the lid, crease, and outer corner.",
     useCase: "Transition shades, crease blending",
     finish: "Soft gradient shadow",
     fibers: "Flexible vegan fibers",
     handle: "Featherweight eye handle",
     visualClass: "eye-detail",
     materials:
-      "Flexible fibers bloom at the tip to diffuse pigment gradually, while the lightweight handle keeps blending relaxed and precise.",
+      "Flexible fibers bloom at the tip to diffuse pigment gradually, while the lightweight handle keeps blending relaxed, precise, and quiet.",
     tutorial: [
       "Hold the brush near the end of the handle to reduce pressure.",
       "Move through the crease in small circular motions.",
@@ -89,14 +89,14 @@ const products = [
     category: "set",
     categoryLabel: "Brush Set",
     description:
-      "A curated four-piece edit for complexion, blush, blending, and definition in everyday routines.",
+      "A four-piece edit for complexion, blush, blending, and definition in an everyday routine with no excess.",
     useCase: "Complete daily routine",
     finish: "Polished and natural",
     fibers: "Mixed-density vegan fibers",
     handle: "Coordinated taupe handles",
     visualClass: "set-detail",
     materials:
-      "The Daily Ritual Set combines mixed-density vegan fibers with coordinated handles for a complete yet streamlined kit. Each brush is chosen to avoid overlap while covering essential steps.",
+      "The Daily Ritual Set combines mixed-density vegan fibers with coordinated handles for a complete yet streamlined kit. Each brush is chosen to avoid overlap while preserving the essential gestures.",
     tutorial: [
       "Start with complexion blending, using broad circular motions.",
       "Add warmth and color with the angled face brush.",
@@ -117,7 +117,7 @@ const products = [
     handle: "Extended balanced handles",
     visualClass: "set-detail",
     materials:
-      "This extended set adds detail, sculpt, and blending variations for more expressive routines. The consistent handle balance helps each tool feel familiar while the fiber shapes remain specialized.",
+      "This extended set adds detail, sculpt, and blending variations for more expressive routines. Consistent handle balance keeps each tool familiar while every fiber shape remains specialized.",
     tutorial: [
       "Map complexion first with the largest brush, keeping coverage sheer.",
       "Switch to sculpt and blush tools to build dimension in translucent layers.",
