@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Explore Aurin product details, materials, multi-angle views, and usage tutorials."
+    >
+    <title>Aurin | Product Detail</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand-mark" href="index.html" aria-label="Aurin home">Aurin</a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+      <nav class="site-nav" id="site-menu" data-site-nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Collection</a>
+        <a href="brand-story.html">Brand Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main data-product-detail>
+      <section class="detail-hero section-reveal">
+        <div class="detail-gallery" aria-label="Product multi-angle gallery" data-detail-gallery></div>
+        <div class="detail-summary">
+          <a class="back-link" href="products.html">&larr; Back to collection</a>
+          <p class="eyebrow" data-detail-category></p>
+          <h1 data-detail-name>Loading product</h1>
+          <p data-detail-description></p>
+          <dl class="spec-list" data-detail-specs></dl>
+          <a class="button button-primary" href="contact.html">Ask About Purchase Channels</a>
+        </div>
+      </section>
+
+      <section class="section detail-section section-reveal" aria-labelledby="materials-title">
+        <div>
+          <p class="eyebrow">Materials</p>
+          <h2 id="materials-title">Made for softness, balance, and control.</h2>
+        </div>
+        <div class="detail-panel">
+          <p data-detail-materials></p>
+        </div>
+      </section>
+
+      <section class="section tutorial-section section-reveal" aria-labelledby="tutorial-title">
+        <div class="section-heading">
+          <p class="eyebrow">Usage tutorial</p>
+          <h2 id="tutorial-title">A refined routine in three gestures.</h2>
+        </div>
+        <ol class="tutorial-steps" data-detail-tutorial></ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand-mark" href="index.html">Aurin</a>
+        <p>Crafted for Effortless Beauty.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:hello@aurinbeauty.com">hello@aurinbeauty.com</a>
+        <a href="https://www.instagram.com/" rel="noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/" rel="noreferrer">TikTok</a>
+      </div>
+      <p class="copyright">&copy; 2026 Aurin. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
