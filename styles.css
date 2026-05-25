@@ -1298,6 +1298,243 @@ p {
   font-size: 0.82rem;
 }
 
+/* Product imagery is built as editorial still-life compositions:
+   soft surface shadows, brushed-metal ferrules, and layered fiber textures. */
+.hero-visual,
+.material-study,
+.story-image,
+.product-portrait,
+.card-visual {
+  --light-cream: rgba(255, 253, 248, 0.92);
+  --warm-shadow: rgba(38, 31, 25, 0.28);
+  --fiber-deep: #2d2925;
+  --fiber-mid: #807365;
+  --fiber-light: #ebe4db;
+  --metal-dark: #51473e;
+  --metal-mid: #aa9b8d;
+  --metal-light: #f1e9df;
+  --handle-dark: #3d352f;
+  --handle-mid: #8d7a66;
+  --handle-light: #d7cabd;
+}
+
+.hero-visual {
+  background:
+    radial-gradient(ellipse at 34% 14%, rgba(255, 253, 248, 0.98), transparent 18rem),
+    radial-gradient(ellipse at 80% 72%, rgba(44, 36, 29, 0.36), transparent 24rem),
+    linear-gradient(128deg, #f0e8de 0%, #d2c2b2 34%, #a28e79 68%, #5f5146 100%);
+  box-shadow:
+    0 70px 130px rgba(45, 37, 30, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.42),
+    inset 0 -160px 180px rgba(31, 26, 22, 0.28);
+}
+
+.hero-visual::before {
+  background:
+    radial-gradient(ellipse at 45% 18%, rgba(255, 253, 248, 0.24), transparent 26%),
+    linear-gradient(90deg, rgba(35, 29, 24, 0.16), transparent 46%),
+    linear-gradient(180deg, transparent 48%, rgba(28, 23, 19, 0.38));
+}
+
+.brush-composition::before {
+  position: absolute;
+  right: 10%;
+  bottom: 11%;
+  left: 14%;
+  height: 18%;
+  content: "";
+  background: radial-gradient(ellipse, rgba(35, 29, 24, 0.32), transparent 66%);
+  filter: blur(18px);
+  transform: rotate(13deg);
+}
+
+.brush {
+  filter:
+    drop-shadow(0 26px 20px rgba(35, 29, 24, 0.24))
+    drop-shadow(0 58px 54px rgba(35, 29, 24, 0.24));
+}
+
+.brush::before {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.26), transparent 16% 84%, rgba(30, 25, 22, 0.3)),
+    linear-gradient(90deg, var(--handle-dark) 0%, var(--handle-light) 41%, var(--handle-mid) 58%, #4c4137 100%);
+  box-shadow:
+    inset 8px 0 12px rgba(255, 255, 255, 0.14),
+    inset -10px 0 18px rgba(30, 25, 22, 0.28);
+}
+
+.brush::after {
+  background:
+    radial-gradient(ellipse at 46% 8%, rgba(255, 253, 248, 0.68), transparent 34%),
+    repeating-linear-gradient(86deg, rgba(255, 255, 255, 0.1) 0 1px, transparent 1px 5px),
+    linear-gradient(90deg, var(--fiber-deep) 0%, var(--fiber-mid) 24%, var(--fiber-light) 52%, #958777 72%, #403833 100%);
+  box-shadow:
+    inset 0 20px 26px rgba(255, 255, 255, 0.12),
+    inset 0 -18px 24px rgba(31, 26, 22, 0.2);
+}
+
+.card-visual {
+  background:
+    radial-gradient(ellipse at 66% 24%, rgba(255, 253, 248, 0.84), transparent 12rem),
+    radial-gradient(ellipse at 68% 78%, rgba(45, 37, 30, 0.18), transparent 15rem),
+    linear-gradient(145deg, rgba(239, 231, 222, 0.72), rgba(188, 171, 154, 0.3));
+}
+
+.card-visual::before,
+.card-visual::after {
+  filter:
+    drop-shadow(0 22px 16px rgba(35, 29, 24, 0.16))
+    drop-shadow(0 48px 40px rgba(35, 29, 24, 0.18));
+}
+
+.face-visual::before,
+.eye-visual::before {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.28), transparent 18% 82%, rgba(28, 23, 19, 0.28)),
+    linear-gradient(90deg, var(--handle-dark), var(--handle-light) 42%, var(--handle-mid) 62%, #4b4036);
+  box-shadow: inset -8px 0 18px rgba(31, 26, 22, 0.22);
+}
+
+.face-visual::after,
+.eye-visual::after {
+  background:
+    radial-gradient(ellipse at 48% 7%, rgba(255, 253, 248, 0.72), transparent 34%),
+    repeating-linear-gradient(88deg, rgba(255, 255, 255, 0.12) 0 1px, transparent 1px 5px),
+    linear-gradient(90deg, var(--fiber-deep), #74695e 25%, var(--fiber-light) 52%, #8a7d70 72%, #3d3630);
+  box-shadow:
+    inset 0 16px 20px rgba(255, 255, 255, 0.14),
+    inset 0 -20px 28px rgba(35, 29, 24, 0.2);
+}
+
+.set-visual::before {
+  background:
+    linear-gradient(90deg, transparent 0 9%, var(--handle-dark) 9% 14%, var(--handle-light) 14% 16%, transparent 16% 28%, #6f604f 28% 33%, #d9ccbe 33% 35%, transparent 35% 47%, #4a4037 47% 52%, #c8b9a9 52% 54%, transparent 54% 66%, #8c7963 66% 71%, #e0d5c9 71% 73%, transparent 73% 100%);
+  filter:
+    drop-shadow(0 22px 16px rgba(35, 29, 24, 0.14))
+    drop-shadow(0 48px 42px rgba(35, 29, 24, 0.18));
+}
+
+.set-visual::after {
+  background:
+    radial-gradient(ellipse at 12% 100%, #352f2a 0 11%, #7e7268 18%, #eee7df 28%, transparent 30%),
+    radial-gradient(ellipse at 39% 100%, #3d3630 0 12%, #8a7f73 18%, #f0e8de 30%, transparent 31%),
+    radial-gradient(ellipse at 68% 100%, #3a332e 0 11%, #7b6e61 18%, #e8dfd5 28%, transparent 30%),
+    repeating-linear-gradient(86deg, rgba(255, 255, 255, 0.1) 0 1px, transparent 1px 5px);
+}
+
+.material-study,
+.story-image {
+  background:
+    radial-gradient(ellipse at 42% 15%, rgba(255, 253, 248, 0.9), transparent 16rem),
+    radial-gradient(ellipse at 70% 76%, rgba(35, 29, 24, 0.34), transparent 22rem),
+    linear-gradient(138deg, #f0e8de 0%, #c5b39f 48%, #725f50 100%);
+  box-shadow:
+    0 70px 130px rgba(45, 37, 30, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.38),
+    inset 0 -150px 170px rgba(31, 26, 22, 0.24);
+}
+
+.fiber-fan,
+.story-image span::before {
+  background:
+    radial-gradient(ellipse at 48% 6%, rgba(255, 253, 248, 0.74), transparent 34%),
+    repeating-linear-gradient(88deg, rgba(255, 255, 255, 0.12) 0 1px, transparent 1px 4px),
+    linear-gradient(90deg, var(--fiber-deep), #74695e 25%, var(--fiber-light) 52%, #8c7f72 73%, #3d3630);
+  box-shadow:
+    inset 0 18px 26px rgba(255, 255, 255, 0.14),
+    inset 0 -22px 30px rgba(35, 29, 24, 0.2);
+}
+
+.handle-detail,
+.story-image span {
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.24), transparent 18% 82%, rgba(31, 26, 22, 0.28)),
+    linear-gradient(90deg, var(--handle-dark), var(--handle-light) 42%, var(--handle-mid) 63%, #4c4137);
+  box-shadow: inset -10px 0 20px rgba(31, 26, 22, 0.24);
+}
+
+.metal-ring {
+  background:
+    linear-gradient(90deg, #3b332e 0%, #87796c 22%, var(--metal-light) 48%, var(--metal-mid) 66%, #4a4038 100%);
+  box-shadow:
+    inset 0 8px 12px rgba(255, 255, 255, 0.16),
+    inset 0 -8px 14px rgba(31, 26, 22, 0.22);
+}
+
+.product-portrait {
+  min-height: 430px;
+  background:
+    radial-gradient(ellipse at 42% 18%, rgba(255, 253, 248, 0.95), transparent 10.5rem),
+    radial-gradient(ellipse at 58% 80%, rgba(42, 34, 28, 0.2), transparent 14rem),
+    linear-gradient(142deg, #f1e8dd 0%, #d1c0ae 48%, #a58f79 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    inset 0 -90px 120px rgba(53, 43, 35, 0.16);
+}
+
+.product-portrait::before {
+  top: 26%;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.3), transparent 18% 82%, rgba(31, 26, 22, 0.3)),
+    linear-gradient(90deg, var(--handle-dark), #b7a897 38%, var(--handle-light) 47%, var(--handle-mid) 65%, #4c4137 100%);
+  box-shadow:
+    inset 7px 0 12px rgba(255, 255, 255, 0.14),
+    inset -9px 0 18px rgba(31, 26, 22, 0.28),
+    0 36px 34px rgba(35, 29, 24, 0.2);
+}
+
+.product-portrait::after {
+  background:
+    radial-gradient(ellipse at 48% 6%, rgba(255, 253, 248, 0.76), transparent 32%),
+    repeating-linear-gradient(88deg, rgba(255, 255, 255, 0.13) 0 1px, transparent 1px 4px),
+    linear-gradient(90deg, #302b27 0%, #7b7065 24%, #eee7df 52%, #95887a 72%, #3e3731 100%);
+  box-shadow:
+    inset 0 16px 24px rgba(255, 255, 255, 0.16),
+    inset 0 -18px 26px rgba(35, 29, 24, 0.22),
+    0 26px 28px rgba(35, 29, 24, 0.2);
+}
+
+.product-portrait.eye-detail {
+  background:
+    radial-gradient(ellipse at 55% 18%, rgba(255, 253, 248, 0.94), transparent 9rem),
+    radial-gradient(ellipse at 42% 82%, rgba(42, 34, 28, 0.18), transparent 13rem),
+    linear-gradient(142deg, #f0e8de 0%, #cec0b1 52%, #9e8974 100%);
+}
+
+.product-portrait.set-detail {
+  background:
+    radial-gradient(ellipse at 42% 18%, rgba(255, 253, 248, 0.92), transparent 10rem),
+    radial-gradient(ellipse at 62% 78%, rgba(42, 34, 28, 0.22), transparent 16rem),
+    linear-gradient(142deg, #f1e8dd 0%, #cdbba8 52%, #8b7661 100%);
+}
+
+.product-portrait.set-detail::before {
+  top: 27%;
+  left: 42%;
+  width: 172px;
+  background:
+    linear-gradient(90deg, transparent 0 8%, #3f3731 8% 13%, #d5c7b8 13% 15%, transparent 15% 27%, #796954 27% 32%, #eadfd3 32% 34%, transparent 34% 46%, #4c4238 46% 51%, #c8b7a5 51% 53%, transparent 53% 65%, #947e66 65% 70%, #eadfd3 70% 72%, transparent 72% 100%);
+  box-shadow: 0 36px 34px rgba(35, 29, 24, 0.18);
+}
+
+.product-portrait.set-detail::after {
+  left: 42%;
+  width: 178px;
+  height: 102px;
+  background:
+    radial-gradient(ellipse at 12% 100%, #332d29 0 10%, #766b61 18%, #eee7df 30%, transparent 31%),
+    radial-gradient(ellipse at 39% 100%, #38312c 0 11%, #867a70 18%, #f1e9df 31%, transparent 32%),
+    radial-gradient(ellipse at 69% 100%, #3d3630 0 10%, #7c7065 18%, #e9dfd4 30%, transparent 31%),
+    repeating-linear-gradient(86deg, rgba(255, 255, 255, 0.11) 0 1px, transparent 1px 5px);
+  box-shadow: 0 26px 28px rgba(35, 29, 24, 0.18);
+}
+
+.gallery-frame {
+  background:
+    linear-gradient(145deg, rgba(255, 253, 248, 0.4), rgba(188, 171, 154, 0.18));
+  box-shadow: inset 0 0 0 1px rgba(51, 44, 37, 0.08);
+}
+
 .section-reveal {
   opacity: 0;
   transform: translateY(26px);
