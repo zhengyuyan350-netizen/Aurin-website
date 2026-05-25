@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta
+      name="description"
+      content="Browse Aurin premium makeup brushes by face brushes, eye brushes, and curated brush sets."
+    >
+    <title>Aurin | Collection</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand-mark" href="index.html" aria-label="Aurin home"><img class="brand-logo-image" src="assets/aurin-logo.svg" alt="Aurin"></a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+      <nav class="site-nav" id="site-menu" data-site-nav>
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Collection</a>
+        <a href="brand-story.html">Brand Story</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page-hero section-reveal">
+        <p class="eyebrow">Product study</p>
+        <h1>Quiet tools for composed routines.</h1>
+        <p>
+          Browse edited forms by gesture and finish. Each brush is considered for
+          how it feels in the hand, how softly it deposits product, and how little it interrupts.
+        </p>
+      </section>
+
+      <section class="section product-listing section-reveal" aria-labelledby="collection-title">
+        <div class="listing-header">
+          <div>
+            <p class="eyebrow">Categorized browsing</p>
+            <h2 id="collection-title">The essentials, precisely edited.</h2>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter products by category">
+            <button class="filter-button active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="face">Face Brushes</button>
+            <button class="filter-button" type="button" data-filter="eye">Eye Brushes</button>
+            <button class="filter-button" type="button" data-filter="set">Brush Sets</button>
+          </div>
+        </div>
+        <div class="product-grid" data-product-grid></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="brand-mark footer-brand" href="index.html"><img class="brand-logo-image" src="assets/aurin-logo.svg" alt="Aurin"></a>
+        <p>Crafted for Effortless Beauty.</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:hello@aurinbeauty.com">hello@aurinbeauty.com</a>
+        <a href="https://www.instagram.com/" rel="noreferrer">Instagram</a>
+        <a href="https://www.tiktok.com/" rel="noreferrer">TikTok</a>
+      </div>
+      <p class="copyright">&copy; 2026 Aurin. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

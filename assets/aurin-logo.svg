@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 390" role="img" aria-labelledby="title">
+  <title id="title">Aurin</title>
+  <defs>
+    <filter id="softInk" x="-6%" y="-10%" width="112%" height="124%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="18" result="grain"/>
+      <feDisplacementMap in="SourceGraphic" in2="grain" scale="3.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <text
+    x="510"
+    y="300"
+    text-anchor="middle"
+    filter="url(#softInk)"
+    fill="#f2a8bf"
+    stroke="#f2a8bf"
+    stroke-width="13"
+    stroke-linejoin="round"
+    paint-order="stroke fill"
+    font-family="Comic Sans MS, Marker Felt, Brush Script MT, Segoe Print, cursive"
+    font-size="305"
+    font-weight="900"
+    letter-spacing="-22"
+  >Aurin</text>
+</svg>
